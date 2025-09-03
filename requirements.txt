@@ -4,6 +4,10 @@
 # Core system monitoring (works on all platforms)
 psutil>=5.9.0
 dnspython>=2.1.0
+networkx>=2.6.0
+scipy>=1.7.0
+scapy>=2.4.5
+scikit-learn>=1.0.0
 
 # GUI and visualization
 matplotlib>=3.5.0
