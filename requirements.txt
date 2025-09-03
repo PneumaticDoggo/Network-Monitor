@@ -3,6 +3,7 @@
 
 # Core system monitoring (works on all platforms)
 psutil>=5.9.0
+dnspython>=2.1.0
 
 # GUI and visualization
 matplotlib>=3.5.0
