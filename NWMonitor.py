@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Enhanced Network Loop Monitor with SNMP and Vendor Detection
-Real network monitoring with switch connectivity and detailed device information
+Real network monitoring with switch connectivity and detailed device information.
 """
 
 # Standard library imports

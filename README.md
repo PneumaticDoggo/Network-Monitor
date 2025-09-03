@@ -4,7 +4,15 @@ A comprehensive network monitoring and loop detection system with machine learni
 
 ## Overview
 
-Network Monitor is an enterprise-grade network analysis tool designed to detect potential network loops, visualize network topology in real-time, and provide intelligent monitoring of network infrastructure. The system uses machine learning algorithms to identify anomalies and potential loop conditions before they cause network outages.
+Network Monitor is a network analysis tool designed to detect potential network loops, visualize network topology in real-time, and provide intelligent monitoring of network infrastructure. The system uses machine learning algorithms to identify anomalies and potential loop conditions before they cause network outages.
+
+## Important Information
+
+This tool is still a work in progress and is by no means a completed product (yet). This version currently got the following issues
+
+- Machine learning generation of the topologies still need work.
+- Live packet capture stays blank.
+-On the go network scan function does not work as expected.
 
 ## Key Features
 
@@ -36,7 +44,7 @@ Network Monitor is an enterprise-grade network analysis tool designed to detect 
 
 ### Prerequisites
 
-- Python 3.7 or higher
+- Python 3.11
 - Administrative privileges (for packet capture)
 - Windows: Npcap or WinPcap driver (for packet capture)
 - Linux: libpcap development libraries
@@ -211,42 +219,21 @@ sudo apt-get install python3-tk
 ## System Requirements
 
 ### Minimum Requirements
-- Python 3.7+
+- Python 3.11+
 - 2GB RAM
 - 1GB available disk space
 - Administrative privileges
 
 ### Recommended Requirements
-- Python 3.9+
+- Python 3.11+
 - 4GB RAM
 - 2GB available disk space
-- Dedicated network monitoring system
 - Multiple network interfaces for comprehensive monitoring
 
 ### Supported Platforms
 - Windows 10/11
 - Linux (Ubuntu 18.04+, CentOS 7+, RHEL 7+)
 - macOS 10.15+
-
-## Contributing
-
-We welcome contributions to improve Network Monitor:
-
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/improvement`)
-3. Commit your changes (`git commit -am 'Add new feature'`)
-4. Push to the branch (`git push origin feature/improvement`)
-5. Create a Pull Request
-
-### Development Guidelines
-- Follow PEP 8 style guidelines
-- Add unit tests for new features
-- Update documentation for API changes
-- Test on multiple platforms when possible
-
-## License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## Security Considerations
 
@@ -255,13 +242,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Network traffic is analyzed but not stored permanently
 - Ensure secure storage of SNMP v3 credentials
 - Run in isolated network environments when possible
-
-## Support
-
-For issues, questions, or contributions:
-- GitHub Issues: Report bugs and request features
-- Documentation: Check this README and inline code comments
-- Community: Join discussions in GitHub Discussions
 
 ## Acknowledgments
 
