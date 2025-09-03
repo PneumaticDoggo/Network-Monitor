@@ -1,0 +1,54 @@
+# Network Monitor - Enterprise Requirements
+# Install with: pip install -r requirements.txt
+
+# Core Dependencies
+numpy>=1.21.0
+matplotlib>=3.5.0
+networkx>=2.6.0
+scipy>=1.7.0
+psutil>=5.9.0
+
+# Machine Learning & Analytics
+scikit-learn>=1.0.2
+umap-learn>=0.5.3
+
+# Network Analysis
+scapy>=2.4.5
+dnspython>=2.1.0
+mac-vendor-lookup>=1.9.0
+
+# SNMP Support
+pysnmp>=4.4.12
+pyasn1>=0.4.8
+pycryptodomex>=3.19.1
+
+# GUI Framework
+# tkinter (included with Python by default)
+
+# Optional Network Interface Detection
+# netifaces>=0.11.0
+# Note: netifaces may require build tools on Windows
+# Program includes fallback using psutil if unavailable
+
+# Development Dependencies (Optional)
+# pytest>=6.2.0
+# pytest-cov>=2.12.0
+# black>=22.0.0
+# flake8>=4.0.0
+
+# Installation Notes:
+# 1. Python 3.7+ required
+# 2. Some features require administrative privileges
+# 3. For Windows: Run as Administrator for packet capture
+# 4. For Linux: May need sudo for packet capture
+# 5. netifaces optional - has psutil fallback
+
+# Windows-specific notes:
+# - If netifaces fails to install, use: pip install --only-binary=all netifaces
+# - Or install Microsoft C++ Build Tools
+# - Or skip netifaces entirely (program works without it)
+
+# Platform packages (install via system package manager):
+# Linux: sudo apt-get install iproute2 bridge-utils net-tools
+# Windows: Built-in networking tools
+# macOS: Built-in networking tools
